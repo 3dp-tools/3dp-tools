@@ -171,6 +171,16 @@ Easy-to-learn browser CAD tool for beginners, education, and simple printable de
 
 ---
 
+### [<img src="https://www.google.com/s2/favicons?domain=www.truedraftcad.com&sz=32" width="22" height="22" alt=""> TrueDraft CAD](https://www.truedraftcad.com/)
+
+![Freemium](https://img.shields.io/badge/Freemium-orange) ![Open Source](https://img.shields.io/badge/Open_Source-blue) ![Web-Based](https://img.shields.io/badge/Web--Based-grey) [![GitHub Stars](https://img.shields.io/github/stars/truedraftcad/truedraft-cad?style=social&label=Stars)](https://github.com/truedraftcad/truedraft-cad)
+
+Open-source (AGPL-3.0) browser 2D/3D architectural floor plan CAD studio that turns sketches, DXF imports, or templates into watertight 1:50–1:200 scale-model STLs with automatic FDM minimum wall thickness clamping and solid baseplates.
+
+📦 **Formats:** STL · OBJ · DXF · PDF · SVG
+
+---
+
 ### [<img src="https://www.google.com/s2/favicons?domain=www.selfcad.com&sz=32" width="22" height="22" alt=""> SelfCAD](https://www.selfcad.com/)
 
 ![Freemium](https://img.shields.io/badge/Freemium-orange) ![Web-Based](https://img.shields.io/badge/Web--Based-grey)

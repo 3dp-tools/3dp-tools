@@ -641,6 +641,14 @@ Browser-based collection of parametric generators for printable workshop and hou
 
 ---
 
+### [<img src="https://www.google.com/s2/favicons?domain=carverelief.com&sz=32" width="22" height="22" alt=""> CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker)
+
+![Free](https://img.shields.io/badge/Free-green) ![Web-Based](https://img.shields.io/badge/Web--Based-grey)
+
+Turn a photo into a flat or curved lithophane STL with adjustable wall thickness and a built-in base.
+
+---
+
 ### [<img src="https://www.google.com/s2/favicons?domain=itslitho.com&sz=32" width="22" height="22" alt=""> ItsLitho](https://itslitho.com/)
 
 ![Free](https://img.shields.io/badge/Free-green) ![Web-Based](https://img.shields.io/badge/Web--Based-grey)
